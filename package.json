@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/chriscalo/format-code#readme",
   "dependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "yawn-yaml": "^2.3.0"
   }
 }
