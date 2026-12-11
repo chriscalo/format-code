@@ -11,9 +11,10 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "eslint": "^9.35.0"
+    "eslint": "^9.39.5"
   },
   "overrides": {
-    "cross-spawn": "^7.1.2"
+    "cross-spawn": "^7.1.2",
+    "flatted": "^3.4.2"
   }
 }
